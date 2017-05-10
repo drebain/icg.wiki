@@ -42,7 +42,7 @@ int wResolution = 640;
 int hResolution = 480;
 
 /// Position of the pixel in image space
-vec2 pixelUV = vec2((float)i / wResolution, (float)j / hResolution);
+vec2 pixelUV = vec2((float)col / wResolution, (float)row / hResolution);
 
 /// Lower and upper corners of the image plane in world space
 vec3 llc = vec3(-1, 1, -1);
