@@ -38,11 +38,8 @@ A simple way to calculate the rays can be derived from the pinhole camera model.
 A drawback of using the pinhole camera model with the sensor behind the hole is that the resulting image will appear flipped. This can be avoided by mirroring the coordinates of the pixels in the image, but can also be avoided by using the *image plane* which lies in front of the pinhole, and flipping the directions of the rays. Calculating the position of a pixel on an image plane for a forward facing camera is simple as the plane is defined by a lower left and an upper right corner:
 
 ```cpp
-int wResolution = 640;
-int hResolution = 480;
-
 /// Position of the pixel in image space
-vec2 pixelUV = vec2((float)col / wResolution, (float)row / hResolution);
+vec2 pixelUV = vec2((float)col / image.cols, (float)row / image.rows);
 
 /// Lower and upper corners of the image plane in world space
 vec3 llc = vec3(-1, 1, -1);
