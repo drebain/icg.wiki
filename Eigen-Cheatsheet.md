@@ -7,3 +7,5 @@ Eigen Operations:
  * Magnitude of vector `v`: `v.norm()`
 
  * Unit length vector `v`: `v.normalized()`
+
+ * Transpose of matrix `m`: `m.transpose()`
