@@ -1,5 +1,7 @@
 Eigen Operations:
 
+ * Z-coordinate of `v`: `v(2)`
+
  * Dot product of vectors `v` and `u`: `v.dot(u)`
 
  * Cross product of vectors `v` and `u`: `v.cross(u)`
