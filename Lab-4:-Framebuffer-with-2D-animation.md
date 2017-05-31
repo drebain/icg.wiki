@@ -6,7 +6,7 @@ In this lab, we will practice using the framebuffer object to add full-screen ef
 
 ## Using the *FrameBuffer* and *ScreenQuad* classes
 
-In this practice, we have wrapped all openGL framebuffer operations into two easy-to-use classes. They are the "FrameBuffer" object, implemented in FrameBuffer.h and "ScreenQuad" object in "_screenquad/ScnrrenQuad.h". In our lab today, we will first render a simple animation onto a framebuffer object, apply post-process effect onto the rendered image, then display the image with those effects.
+In this practice, we have wrapped all openGL framebuffer operations into two easy-to-use classes. They are the "FrameBuffer" object, implemented in FrameBuffer.h and "ScreenQuad" object in "ScreenQuad.h". In our lab today, we will first render a simple animation onto a framebuffer object, apply post-process effect onto the rendered image, then display the image with those effects.
 
 Framebuffers and two-pass rendering are very powerful tools to create many interesting visual effects. Here, we will only demo how to use these two classes from a user's perspective, without going into details about their internal implementation.
 
