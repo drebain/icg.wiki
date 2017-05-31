@@ -127,5 +127,3 @@ color = texture(tex,uv).rgb;
 }
 
 ``` 
-
-![an animation with gaussian blur](https://github.com/luckysama/icg/wiki/images/lab5pic.png)
