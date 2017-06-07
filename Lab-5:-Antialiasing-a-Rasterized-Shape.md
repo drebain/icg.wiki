@@ -6,7 +6,7 @@ The code for this lab is in the 'antialiasing' subfolder of the icg repository. 
 
 ## Rasterizing an Implicit Shape
 
-The shader code you are given draws a black-and-white outline of a simple shape to the screen. It does this by sampling the *implicit function* of the shape which takes a position `uv` in screen space and returns a value that is equal to one if the point is inside the shape and zero if it is outside. By default, this function is evaluated once per pixel, and is used to determine the color of the pixel.
+The shader code you are given draws a black-and-white outline of a simple shape to the screen. It does this by sampling the *implicit function* of the shape which takes a position `uv` in screen space and returns a value that is equal to zero if the point is inside the shape and one if it is outside. By default, this function is evaluated once per pixel, and is used to determine the color of the pixel.
 
 ## Antialiasing the Shape
 
